@@ -1,0 +1,24 @@
+# Secrets: API keys live only in .env, never in git
+.env
+.env.*
+!.env.example
+
+# Private data: attack prompts and raw model outputs are never published
+data/private/
+results/raw/
+results/*.csv
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS / editors
+.DS_Store
+
+# Dry-run data is fake and regenerable
+results/dryrun/*.csv
+results/dryrun/labeling/
+results/dryrun/pilot/
+results/dryrun/rewrite/
